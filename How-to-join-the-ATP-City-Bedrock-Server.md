@@ -1,15 +1,13 @@
 ## Java Edition clients (Windows, MacOS, Linux)
-To connect to the ATP City server, log into Minecraft, select Multiplayer from the main menu, click the Add Server button, and enter the <i>Java IP</i> `java.atpcity.ga:25690` as the IP address.
-
-Note that to access the ATP City server you need to run the same version of Minecraft as the latest version which GeyserMC supports (as of 29/12/2020, v1.16.4). If you need help with this, you can learn more in the minecraft.net article on [Changing game version](https://help.minecraft.net/hc/en-us/articles/360034754852-Changing-game-versions-).
+**NOT SUPPORTED**
 
 ## Bedrock Edition clients (Windows 10, Android, iOS, iPadOS)
-To connect to the ATP City Server, go to your Minecraft Bedrock client (e.g. Minecraft: Windows 10 Edition), press "Play", then go to the "Servers" tab. In the "Additional Servers" category, press "Add Server", then for the Server Address, enter the <i>Bedrock IP</i> `bedrock.atpcity.ga`, and for port, enter the <i>Bedrock Port</i> `25690`. This may not be available for every Minecraft Bedrock client.
+To connect to the ATP City Server, go to your Minecraft Bedrock client (e.g. Minecraft: Windows 10 Edition), press "Play", then go to the "Servers" tab. In the "Additional Servers" category, press "Add Server", then for the Server Address, enter the <i>IP</i> `be.atpcity.ga`, and for port, enter the <i>Port</i> `19155`. This may not be available for every Minecraft Bedrock client.
 
 ## Bedrock Edition clients (Xbox One, PlayStation 4, Nintendo Switch)
 To connect to the ATP City Server, you will need an online service subscription for the console, which are <a href=https://www.xbox.com/en-us/live/gold target=_blank>Xbox Live Gold</a>, <a href=https://www.playstation.com/en-us/ps-plus target=_blank>PlayStation Plus</a>, and <a href=https://www.nintendo.com/switch/online-service target=_blank>Nintendo Switch Online</a> respectively.
 [Refer to the playlist](https://youtube.com/playlist?list=PL5yvgBLKkG3Oosv2FNn7KdQd2kjvBqet1) to use <a href=https://github.com/Pugmatt/BedrockConnect target=_blank>BedrockConnect</a> to connect to any Bedrock server.
-Enter the <i>Bedrock IP</i> `bedrock.atpcity.ga` for the <i>Server Address</i>, and enter the <i>Bedrock Port</i> `25690` for the <i>Server Port</i>. Toggle <i>Add to server list</i> for ease of joining in the future.
+Enter the <i>BIP</i> `be.atpcity.ga` for the <i>Server Address</i>, and enter the <i>Port</i> `19155` for the <i>Server Port</i>. Toggle <i>Add to server list</i> for ease of joining in the future.
 
 ## List of all IP addresses
 If the IP supplied above did not work correctly, you may try the other IP addresses listed in the list below:
@@ -17,18 +15,15 @@ If the IP supplied above did not work correctly, you may try the other IP addres
     <tr>
         <td rowspan=2>&nbsp;</td>
         <td colspan=2>Bedrock Edition</td>
-        <td>Java Edition</td>
     </tr>
     <tr>
         <td>Server Address (IP)</td>
         <td>Server Port</td>
-        <td>IP Address</td>
     </tr>
     <tr>
         <td>Direct Connection IP</td>
-        <td>172.96.160.37</td>
-        <td>25690</td>
-        <td>172.96.160.37:25690</td>
+        <td>104.243.37.201</td>
+        <td>19155</td>
     </tr>
     <tr>
         <td>Through Cloudflare DNS</td>
