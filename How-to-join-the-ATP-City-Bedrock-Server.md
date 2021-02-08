@@ -66,7 +66,7 @@ If you wish to make sure, a list of Minecraft clients is available below.
     <tr>
         <td rowspan=11>Not supported</td>
         <td>Minecraft: China Java Edition (Windows)</td>
-        <td rowspan=15>&nbsp;</td>
+        <td rowspan=16>&nbsp;</td>
     </tr>
     <tr>
         <td>Minecraft: Java Edition Premium/ Cracked (Windows/ MacOS/ Linux)</td>
