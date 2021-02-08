@@ -49,7 +49,7 @@ If you wish to make sure, a list of Minecraft clients is available below.
     <tr>
         <td rowspan=7>Supported</td>
         <td>Minecraft (Android)</td>
-        <td rowspan=3><a href=https://hackmd.io/5FSJwuddT3aAZ81b626Hqw?view#Bedrock-Edition-clients-Windows-10-Android-iOS-iPadOS>Connection through GeyserMC</a></td>
+        <td rowspan=3><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Main-or-Parkour-Server#bedrock-edition-clients-windows-10-android-ios-ipados">Connection through GeyserMC</a></td>
     </tr>
     <tr>
         <td>Minecraft (iOS/ iPadOS)</td>
@@ -59,19 +59,19 @@ If you wish to make sure, a list of Minecraft clients is available below.
     </tr>
     <tr>
         <td>Minecraft (PlayStation 4)</td>
-        <td><a href=https://hackmd.io/5FSJwuddT3aAZ81b626Hqw?view#Bedrock-Edition-clients-Xbox-One-PlayStation-4-Nintendo-Switch>Connection through BedrockConnect and GeyserMC, requires a PlayStation Plus subscription</a></td>
+        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Main-or-Parkour-Server#bedrock-edition-clients-xbox-one-playstation-4-nintendo-switch">Connection through BedrockConnect and GeyserMC, requires a PlayStation Plus subscription</a></td>
     </tr>
     <tr>
         <td>Minecraft (Nintendo Switch)</td>
-        <td><a href=https://hackmd.io/5FSJwuddT3aAZ81b626Hqw?view#Bedrock-Edition-clients-Xbox-One-PlayStation-4-Nintendo-Switch>Connection through BedrockConnect and GeyserMC, requires a Nintendo Switch Online subscription</a></td>
+        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Main-or-Parkour-Server#bedrock-edition-clients-xbox-one-playstation-4-nintendo-switch">Connection through BedrockConnect and GeyserMC, requires a Nintendo Switch Online subscription</a></td>
     </tr>
     <tr>
         <td>Minecraft (Xbox One)</td>
-        <td><a href=https://hackmd.io/5FSJwuddT3aAZ81b626Hqw?view#Bedrock-Edition-clients-Xbox-One-PlayStation-4-Nintendo-Switch>Connection through BedrockConnect and GeyserMC, requires an Xbox Live Gold subscription</a></td>
+        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Main-or-Parkour-Server#bedrock-edition-clients-xbox-one-playstation-4-nintendo-switch">Connection through BedrockConnect and GeyserMC, requires an Xbox Live Gold subscription</a></td>
     </tr>
     <tr>
         <td>Minecraft: Java Edition Premium/ Cracked (Windows/ MacOS/ Linux)</td>
-        <td><a href=https://hackmd.io/5FSJwuddT3aAZ81b626Hqw?view#Java-Edition-clients-Windows-MacOS-Linux>Direct Connection</a></td>
+        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Main-or-Parkour-Server#java-edition-clients-windows-macos-linux">Direct Connection</a></td>
     </tr>
     <tr>
         <td rowspan=10>Not supported</td>
