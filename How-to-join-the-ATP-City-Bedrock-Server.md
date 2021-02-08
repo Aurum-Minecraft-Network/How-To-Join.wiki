@@ -53,15 +53,15 @@ If you wish to make sure, a list of Minecraft clients is available below.
     </tr>
     <tr>
         <td>Minecraft (PlayStation 4)</td>
-        <td><a href=https://hackmd.io/5FSJwuddT3aAZ81b626Hqw?view#Bedrock-Edition-clients-Xbox-One-PlayStation-4-Nintendo-Switch>Connection through BedrockConnect, requires a PlayStation Plus subscription</a></td>
+        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Bedrock-Server#bedrock-edition-clients-xbox-one-playstation-4-nintendo-switch">Connection through BedrockConnect, requires a PlayStation Plus subscription</a></td>
     </tr>
     <tr>
         <td>Minecraft (Nintendo Switch)</td>
-        <td><a href=https://hackmd.io/5FSJwuddT3aAZ81b626Hqw?view#Bedrock-Edition-clients-Xbox-One-PlayStation-4-Nintendo-Switch>Connection through BedrockConnect, requires a Nintendo Switch Online subscription</a></td>
+        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Bedrock-Server#bedrock-edition-clients-xbox-one-playstation-4-nintendo-switch">Connection through BedrockConnect, requires a Nintendo Switch Online subscription</a></td>
     </tr>
     <tr>
         <td>Minecraft (Xbox One)</td>
-        <td><a href=https://hackmd.io/5FSJwuddT3aAZ81b626Hqw?view#Bedrock-Edition-clients-Xbox-One-PlayStation-4-Nintendo-Switch>Connection through BedrockConnect, requires an Xbox Live Gold subscription</a></td>
+        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Bedrock-Server#bedrock-edition-clients-xbox-one-playstation-4-nintendo-switch">Connection through BedrockConnect, requires an Xbox Live Gold subscription</a></td>
     </tr>
     <tr>
         <td rowspan=11>Not supported</td>
