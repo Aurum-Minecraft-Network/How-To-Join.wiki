@@ -43,7 +43,7 @@ If you wish to make sure, a list of Minecraft clients is available below.
     <tr>
         <td rowspan=6>Supported</td>
         <td>Minecraft (Android)</td>
-        <td rowspan=3><a href=https://hackmd.io/5FSJwuddT3aAZ81b626Hqw?view#Bedrock-Edition-clients-Windows-10-Android-iOS-iPadOS>Connection through GeyserMC</a></td>
+        <td rowspan=3>[Direct Connection](#bedrock-edition-clients-windows-10-android-ios-ipados)</td>
     </tr>
     <tr>
         <td>Minecraft (iOS/ iPadOS)</td>
