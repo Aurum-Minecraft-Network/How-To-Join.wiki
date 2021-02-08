@@ -7,7 +7,7 @@ To connect to the ATP City Server, go to your Minecraft Bedrock client (e.g. Min
 ## Bedrock Edition clients (Xbox One, PlayStation 4, Nintendo Switch)
 To connect to the ATP City Server, you will need an online service subscription for the console, which are <a href=https://www.xbox.com/en-us/live/gold target=_blank>Xbox Live Gold</a>, <a href=https://www.playstation.com/en-us/ps-plus target=_blank>PlayStation Plus</a>, and <a href=https://www.nintendo.com/switch/online-service target=_blank>Nintendo Switch Online</a> respectively.
 [Refer to the playlist](https://youtube.com/playlist?list=PL5yvgBLKkG3Oosv2FNn7KdQd2kjvBqet1) to use <a href=https://github.com/Pugmatt/BedrockConnect target=_blank>BedrockConnect</a> to connect to any Bedrock server.
-Enter the <i>BIP</i> `be.atpcity.ga` for the <i>Server Address</i>, and enter the <i>Port</i> `19155` for the <i>Server Port</i>. Toggle <i>Add to server list</i> for ease of joining in the future.
+Enter the <i>IP</i> `be.atpcity.ga` for the <i>Server Address</i>, and enter the <i>Port</i> `19155` for the <i>Server Port</i>. Toggle <i>Add to server list</i> for ease of joining in the future.
 
 ## List of all IP addresses
 If the IP supplied above did not work correctly, you may try the other IP addresses listed in the list below:
@@ -27,9 +27,8 @@ If the IP supplied above did not work correctly, you may try the other IP addres
     </tr>
     <tr>
         <td>Through Cloudflare DNS</td>
-        <td>bedrock.atpcity.ga</td>
-        <td>25690</td>
-        <td>java.atpcity.ga:25690</td>
+        <td>be.atpcity.ga</td>
+        <td>19155</td>
     </tr>
 </table>
 
@@ -42,7 +41,7 @@ If you wish to make sure, a list of Minecraft clients is available below.
         <td>Method</td>
     </tr>
     <tr>
-        <td rowspan=7>Supported</td>
+        <td rowspan=6>Supported</td>
         <td>Minecraft (Android)</td>
         <td rowspan=3><a href=https://hackmd.io/5FSJwuddT3aAZ81b626Hqw?view#Bedrock-Edition-clients-Windows-10-Android-iOS-iPadOS>Connection through GeyserMC</a></td>
     </tr>
@@ -65,13 +64,13 @@ If you wish to make sure, a list of Minecraft clients is available below.
         <td><a href=https://hackmd.io/5FSJwuddT3aAZ81b626Hqw?view#Bedrock-Edition-clients-Xbox-One-PlayStation-4-Nintendo-Switch>Connection through BedrockConnect and GeyserMC, requires an Xbox Live Gold subscription</a></td>
     </tr>
     <tr>
-        <td>Minecraft: Java Edition Premium/ Cracked (Windows/ MacOS/ Linux)</td>
-        <td><a href=https://hackmd.io/5FSJwuddT3aAZ81b626Hqw?view#Java-Edition-clients-Windows-MacOS-Linux>Direct Connection</a></td>
-    </tr>
-    <tr>
-        <td rowspan=10>Not supported</td>
+        <td rowspan=11>Not supported</td>
         <td>Minecraft: China Java Edition (Windows)</td>
         <td rowspan=15>&nbsp;</td>
+    </tr>
+    <tr>
+        <td>Minecraft: Java Edition Premium/ Cracked (Windows/ MacOS/ Linux)</td>
+        <td><a href=https://hackmd.io/5FSJwuddT3aAZ81b626Hqw?view#Java-Edition-clients-Windows-MacOS-Linux>Direct Connection</a></td>
     </tr>
     <tr>
         <td>Minecraft: China Bedrock Edition (Android/ iOS/ iPadOS)</td>
