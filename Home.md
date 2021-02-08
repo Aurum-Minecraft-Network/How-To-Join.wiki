@@ -1,0 +1,4 @@
+# Welcome to the ATP City How to Join wiki!
+## Choose a server from the list to get started:
+ * ATP City Main/ Parkour Server
+ * ATP City Bedrock Server
