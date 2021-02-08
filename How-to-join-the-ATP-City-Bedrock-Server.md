@@ -43,7 +43,7 @@ If you wish to make sure, a list of Minecraft clients is available below.
     <tr>
         <td rowspan=6>Supported</td>
         <td>Minecraft (Android)</td>
-        <td rowspan=3>[Direct Connection](#bedrock-edition-clients-windows-10-android-ios-ipados)</td>
+        <td rowspan=3><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Bedrock-Server#bedrock-edition-clients-windows-10-android-ios-ipados">Direct Connection</a></td>
     </tr>
     <tr>
         <td>Minecraft (iOS/ iPadOS)</td>
