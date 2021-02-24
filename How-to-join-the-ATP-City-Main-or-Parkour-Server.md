@@ -7,7 +7,7 @@ Note that to access the ATP City server you need to run the same version of Mine
 To connect to the ATP City Server, go to your Minecraft Bedrock client (e.g. Minecraft: Windows 10 Edition), press "Play", then go to the "Servers" tab. In the "Additional Servers" category, press "Add Server", then for the Server Address, enter the <i>Bedrock IP</i> `bedrock.atpcity.ga`, and for port, enter the <i>Bedrock Port</i> `25690`. This may not be available for every Minecraft Bedrock client.
 
 ## Bedrock Edition clients (Xbox One, Nintendo Switch)
-To connect to the ATP City Server, you will need an online service subscription for the console, which are <a href=https://www.xbox.com/en-us/live/gold target=_blank>Xbox Live Gold</a>, <a href=https://www.playstation.com/en-us/ps-plus target=_blank>PlayStation Plus</a>, and <a href=https://www.nintendo.com/switch/online-service target=_blank>Nintendo Switch Online</a> respectively. Use BedrockConnect to connect to the server as follows:
+To connect to the ATP City Server, you will need an online service subscription for the console, which are <a href=https://www.xbox.com/en-us/live/gold target=_blank>Xbox Live Gold</a> and <a href=https://www.nintendo.com/switch/online-service target=_blank>Nintendo Switch Online</a> respectively. Use BedrockConnect to connect to the server as follows:
 ### Nintendo Switch 
 (Video linked below)
 
@@ -86,7 +86,7 @@ If you wish to make sure, a list of Minecraft clients is available below.
     </tr>
     <tr>
         <td>Minecraft (PlayStation 4)</td>
-        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Main-or-Parkour-Server#bedrock-edition-clients-playstation-4">Connection through BedrockConnect and other methods, requires a PlayStation Plus subscription</a></td>
+        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Main-or-Parkour-Server#bedrock-edition-clients-playstation-4">Connection through GeyserMC and other methods, requires a PlayStation Plus subscription</a></td>
     </tr>
     <tr>
         <td>Minecraft (Nintendo Switch)</td>
