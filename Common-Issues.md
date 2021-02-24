@@ -28,6 +28,7 @@ If the issue still persists, try a new set of server IP and Port:
         <td>java.atpcity.ga:25690</td>
     </tr>
 </table>
+
 ## Bedrock Server
 <table>
     <tr>
@@ -49,6 +50,7 @@ If the issue still persists, try a new set of server IP and Port:
         <td>19244</td>
     </tr>
 </table>
+
 # Need owner permission to join realm
 **Our server is not a realm.**
 Please make sure that you are using the "Server" tab for adding the server information.
