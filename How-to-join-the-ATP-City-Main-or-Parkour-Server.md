@@ -8,14 +8,15 @@ To connect to the ATP City Server, go to your Minecraft Bedrock client (e.g. Min
 
 ## Bedrock Edition clients (Xbox One, Nintendo Switch)
 To connect to the ATP City Server, you will need an online service subscription for the console, which are <a href=https://www.xbox.com/en-us/live/gold target=_blank>Xbox Live Gold</a> and <a href=https://www.nintendo.com/switch/online-service target=_blank>Nintendo Switch Online</a> respectively. Use BedrockConnect to connect to the server as follows:
-### Nintendo Switch 
-(Video linked below)
-
-[![Nintendo Switch BedrockConnect](https://img.youtube.com/vi/zalT_oR1nPM/0.jpg)](https://www.youtube.com/watch?v=zalT_oR1nPM)
 ### Xbox One
 (Video linked below)
 
 [![Xbox One BedrockConnect](https://img.youtube.com/vi/g8mHvasVHMs/0.jpg)](https://www.youtube.com/watch?v=g8mHvasVHMs)
+
+### Nintendo Switch 
+(Video linked below)
+
+[![Nintendo Switch BedrockConnect](https://img.youtube.com/vi/zalT_oR1nPM/0.jpg)](https://www.youtube.com/watch?v=zalT_oR1nPM)
 
 Enter the <i>Bedrock IP</i> `bedrock.atpcity.ga` for the <i>Server Address</i>, and enter the <i>Bedrock Port</i> `25690` for the <i>Server Port</i>. Toggle <i>Add to server list</i> for ease of joining in the future.
 ## Bedrock Edition Clients (PlayStation 4)
