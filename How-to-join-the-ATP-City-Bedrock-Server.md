@@ -4,10 +4,40 @@
 ## Bedrock Edition clients (Windows 10, Android, iOS, iPadOS)
 To connect to the ATP City Server, go to your Minecraft Bedrock client (e.g. Minecraft: Windows 10 Edition), press "Play", then go to the "Servers" tab. In the "Additional Servers" category, press "Add Server", then for the Server Address, enter the <i>IP</i> `be.atpcity.ga`, and for port, enter the <i>Port</i> `19244`. This may not be available for every Minecraft Bedrock client.
 
-## Bedrock Edition clients (Xbox One, PlayStation 4, Nintendo Switch)
-To connect to the ATP City Server, you will need an online service subscription for the console, which are <a href=https://www.xbox.com/en-us/live/gold target=_blank>Xbox Live Gold</a>, <a href=https://www.playstation.com/en-us/ps-plus target=_blank>PlayStation Plus</a>, and <a href=https://www.nintendo.com/switch/online-service target=_blank>Nintendo Switch Online</a> respectively.
-[Refer to the playlist](https://youtube.com/playlist?list=PL5yvgBLKkG3Oosv2FNn7KdQd2kjvBqet1) to use <a href=https://github.com/Pugmatt/BedrockConnect target=_blank>BedrockConnect</a> to connect to any Bedrock server.
+## Bedrock Edition clients (Xbox One, Nintendo Switch)
+To connect to the ATP City Server, you will need an online service subscription for the console, which are <a href=https://www.xbox.com/en-us/live/gold target=_blank>Xbox Live Gold</a> and <a href=https://www.nintendo.com/switch/online-service target=_blank>Nintendo Switch Online</a> respectively. Use BedrockConnect to connect to the server as follows:
+### Xbox One
+(Video linked below)
+
+[![Xbox One BedrockConnect](https://img.youtube.com/vi/g8mHvasVHMs/0.jpg)](https://www.youtube.com/watch?v=g8mHvasVHMs)
+
+### Nintendo Switch 
+(Video linked below)
+
+[![Nintendo Switch BedrockConnect](https://img.youtube.com/vi/zalT_oR1nPM/0.jpg)](https://www.youtube.com/watch?v=zalT_oR1nPM)
+
 Enter the <i>IP</i> `be.atpcity.ga` for the <i>Server Address</i>, and enter the <i>Port</i> `19244` for the <i>Server Port</i>. Toggle <i>Add to server list</i> for ease of joining in the future.
+## Bedrock Edition Clients (PlayStation 4)
+Unfortunately at this time, PS4 does not have any external server support. However, there are ways around this by emulating a LAN game on your network on another device.
+
+*Note that you will need a [PlayStation Plus](https://www.playstation.com/en-us/ps-plus/) subscription.*
+*Note that this method will also work with any other Bedrock platform other than Nintendo Switch.*
+
+### Using a PC with a PlayStation 4
+
+If you have a PC, you can use [Phantom](https://github.com/jhead/phantom). 
+
+### Using an Android Device with a PlayStation 4
+If you have an Android device, you have several options: 
+- [Work in progress Geyser Android app](https://github.com/rtm516/GeyserAndroid)
+- [MC Lan Proxy (Trial)](https://discord.com/channels/613163671870242838/613194762249437245/770699493482037310)
+- [MC Lan Proxy (Paid)](https://play.google.com/store/apps/details?id=com.luzenna.mineproxydroid)
+- [MC Server Connector](https://play.google.com/store/apps/details?id=com.smokiem.mcserverconnector)
+
+### Using an iOS device with a PlayStation 4
+If you have an iOS 14+ device, you can use [BedrockTogether](https://apps.apple.com/app/bedrocktogether/id1534593376).
+
+Enter the <i>IP</i> `be.atpcity.ga` for the <i>Server Address</i>, and enter the <i>Port</i> `19244` for the <i>Server Port</i>.
 
 ## List of all IP addresses
 If the IP supplied above did not work correctly, you may try the other IP addresses listed in the list below:
@@ -53,15 +83,15 @@ If you wish to make sure, a list of Minecraft clients is available below.
     </tr>
     <tr>
         <td>Minecraft (PlayStation 4)</td>
-        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Bedrock-Server#bedrock-edition-clients-xbox-one-playstation-4-nintendo-switch">Connection through BedrockConnect, requires a PlayStation Plus subscription</a></td>
+        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Main-or-Parkour-Server#bedrock-edition-clients-playstation-4">Connection through GeyserMC and other methods, requires a PlayStation Plus subscription</a></td>
     </tr>
     <tr>
         <td>Minecraft (Nintendo Switch)</td>
-        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Bedrock-Server#bedrock-edition-clients-xbox-one-playstation-4-nintendo-switch">Connection through BedrockConnect, requires a Nintendo Switch Online subscription</a></td>
+        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Main-or-Parkour-Server#bedrock-edition-clients-xbox-one-nintendo-switch">Connection through BedrockConnect and GeyserMC, requires a Nintendo Switch Online subscription</a></td>
     </tr>
     <tr>
         <td>Minecraft (Xbox One)</td>
-        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Bedrock-Server#bedrock-edition-clients-xbox-one-playstation-4-nintendo-switch">Connection through BedrockConnect, requires an Xbox Live Gold subscription</a></td>
+        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Main-or-Parkour-Server#bedrock-edition-clients-xbox-one-nintendo-switch">Connection through BedrockConnect and GeyserMC, requires an Xbox Live Gold subscription</a></td>
     </tr>
     <tr>
         <td rowspan=11>Not supported</td>
