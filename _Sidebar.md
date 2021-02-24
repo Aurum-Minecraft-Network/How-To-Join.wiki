@@ -1,2 +1,2 @@
 - Connecting to the server
-  - [Main/ Parkour Server](How to join the ATP City Bedrock Server)
+  - [Main/ Parkour Server](How-to-join-the-ATP-City-Bedrock-Server)
