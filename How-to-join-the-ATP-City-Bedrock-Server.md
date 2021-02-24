@@ -20,8 +20,7 @@ Enter the <i>IP</i> `be.atpcity.ga` for the <i>Server Address</i>, and enter the
 ## Bedrock Edition Clients (PlayStation 4)
 Unfortunately at this time, PS4 does not have any external server support. However, there are ways around this by emulating a LAN game on your network on another device.
 
-*Note that you will need a [PlayStation Plus](https://www.playstation.com/en-us/ps-plus/) subscription.*
-*Note that this method will also work with any other Bedrock platform other than Nintendo Switch.*
+*Note that you will need a [PlayStation Plus](https://www.playstation.com/en-us/ps-plus/) subscription.*<br/>*Note that this method will also work with any other Bedrock platform other than Nintendo Switch.*
 
 ### Using a PC with a PlayStation 4
 
