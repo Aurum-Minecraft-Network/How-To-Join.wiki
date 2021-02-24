@@ -1,2 +1,5 @@
 - Connecting to the server
-  - [Main/ Parkour Server](How-to-join-the-ATP-City-Bedrock-Server)
+  - [Main/ Parkour Server](How-to-join-the-ATP-City-Main-or-Parkour-Server)
+  - [Bedrock Server](How-to-join-the-ATP-City-Bedrock-Server)
+- Troubleshooting
+  - [Common issues]
