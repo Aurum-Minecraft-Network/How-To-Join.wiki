@@ -2,4 +2,4 @@
   - [Main/ Parkour Server](How-to-join-the-ATP-City-Main-or-Parkour-Server)
   - [Bedrock Server](How-to-join-the-ATP-City-Bedrock-Server)
 - Troubleshooting
-  - [Common issues]
+  - [Common issues](Common-Issues)
