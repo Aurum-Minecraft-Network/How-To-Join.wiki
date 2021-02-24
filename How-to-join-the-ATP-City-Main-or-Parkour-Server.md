@@ -1,7 +1,7 @@
 ## Java Edition clients (Windows, MacOS, Linux)
 To connect to the ATP City server, log into Minecraft, select Multiplayer from the main menu, click the Add Server button, and enter the <i>Java IP</i> `java.atpcity.ga:25690` as the IP address.
 
-Note that to access the ATP City server you need to run the same version of Minecraft as the latest version which GeyserMC supports (as of 29/12/2020, v1.16.4). If you need help with this, you can learn more in the minecraft.net article on [Changing game version](https://help.minecraft.net/hc/en-us/articles/360034754852-Changing-game-versions-).
+Note that to access the ATP City server you need to run the same version of Minecraft as the latest version which GeyserMC supports (as of 24/02/2021, v1.16.5). If you need help with this, you can learn more in the minecraft.net article on [Changing game version](https://help.minecraft.net/hc/en-us/articles/360034754852-Changing-game-versions-).
 
 ## Bedrock Edition clients (Windows 10, Android, iOS, iPadOS)
 To connect to the ATP City Server, go to your Minecraft Bedrock client (e.g. Minecraft: Windows 10 Edition), press "Play", then go to the "Servers" tab. In the "Additional Servers" category, press "Add Server", then for the Server Address, enter the <i>Bedrock IP</i> `bedrock.atpcity.ga`, and for port, enter the <i>Bedrock Port</i> `25690`. This may not be available for every Minecraft Bedrock client.
@@ -22,9 +22,11 @@ Enter the <i>Bedrock IP</i> `bedrock.atpcity.ga` for the <i>Server Address</i>, 
 ## Bedrock Edition Clients (PlayStation 4)
 Unfortunately at this time, PS4 does not have any external server support. However, there are ways around this by emulating a LAN game on your network on another device.
 
+*Note that you will need a [PlayStation Plus](https://www.playstation.com/en-us/ps-plus/) subscription.*
 *Note that this method will also work with any other Bedrock platform other than Nintendo Switch.*
 
 ### Using a PC with a PlayStation 4
+
 If you have a PC, you can use [Phantom](https://github.com/jhead/phantom). 
 
 ### Using an Android Device with a PlayStation 4
