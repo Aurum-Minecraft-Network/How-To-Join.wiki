@@ -1,0 +1,56 @@
+This page can help to troubleshoot some of your problems while connecting to our server. If this did not solve your issue, go to our [Discord Server](https://discord.atpcity.ga) to get more help.
+# Unable to connect to world.
+This is a very common problem. Simply restart Minecraft: Bedrock Edition and connect to the server after the words "ATP City" appear as bottom text in the button for our server.
+If the issue persists, make sure whether you have input the correct server IP Address and Port.
+If the issue still persists, try a new set of server IP and Port:
+## Main/ Parkour Server
+<table>
+    <tr>
+        <td rowspan=2>&nbsp;</td>
+        <td colspan=2>Bedrock Edition</td>
+        <td>Java Edition</td>
+    </tr>
+    <tr>
+        <td>Server Address (IP)</td>
+        <td>Server Port</td>
+        <td>IP Address</td>
+    </tr>
+    <tr>
+        <td>Direct Connection IP</td>
+        <td>172.96.160.37</td>
+        <td>25690</td>
+        <td>172.96.160.37:25690</td>
+    </tr>
+    <tr>
+        <td>Through Cloudflare DNS</td>
+        <td>bedrock.atpcity.ga</td>
+        <td>25690</td>
+        <td>java.atpcity.ga:25690</td>
+    </tr>
+</table>
+## Bedrock Server
+<table>
+    <tr>
+        <td rowspan=2>&nbsp;</td>
+        <td colspan=2>Bedrock Edition</td>
+    </tr>
+    <tr>
+        <td>Server Address (IP)</td>
+        <td>Server Port</td>
+    </tr>
+    <tr>
+        <td>Direct Connection IP</td>
+        <td>45.134.8.50</td>
+        <td>19244</td>
+    </tr>
+    <tr>
+        <td>Through Cloudflare DNS</td>
+        <td>be.atpcity.ga</td>
+        <td>19244</td>
+    </tr>
+</table>
+# Need owner permission to join realm
+**Our server is not a realm.**
+Please make sure that you are using the "Server" tab for adding the server information.
+# Timed out
+If you are on Bedrock Edition, please contact the owner at the [Discord Server](https://discord.atpcity.ga). This is likely a GeyserMC issue and could be solved by updating GeyserMC.
