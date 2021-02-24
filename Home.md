@@ -3,4 +3,4 @@
  * [[ATP City Main/ Parkour Server (Java & Bedrock)|How-to-join-the-ATP-City-Main-or-Parkour-Server]]
  * [[ATP City Bedrock Server (Bedrock)|How-to-join-the-ATP-City-Bedrock-Server]]
 
-## [Troubleshoot here](Common-Issues)
+Or, [troubleshoot here](Common-Issues)
