@@ -1,7 +1,6 @@
-This page can help to troubleshoot some of your problems while connecting to our server. If this did not solve your issue, go to our [Discord Server](https://discord.atpcity.ga) to get more help.
+This page can help to troubleshoot some of your problems while connecting to our server. If this did not solve your issue, go to our [Discord Server](https://discord.aurummcnet.ga) to get more help.
 # Unable to connect to world.
-This is a very common problem. Simply restart Minecraft: Bedrock Edition and connect to the server after the words "ATP City" appear as bottom text in the button for our server.<br/>If the issue persists, make sure whether you have input the correct server IP Address and Port.<br/>If the issue still persists, try a new set of server IP and Port:
-## Main/ Parkour Server
+This is a very common problem. Simply restart Minecraft: Bedrock Edition and connect to the server after the words "Aurum Minecraft Network" appear as bottom text in the button for our server.<br/>If the issue persists, make sure whether you have input the correct server IP Address and Port.<br/>If the issue still persists, try a new set of server IP and Port:
 <table>
     <tr>
         <td rowspan=2>&nbsp;</td>
@@ -20,32 +19,26 @@ This is a very common problem. Simply restart Minecraft: Bedrock Edition and con
         <td>172.96.160.37:25690</td>
     </tr>
     <tr>
-        <td>Through Cloudflare DNS</td>
-        <td>bedrock.atpcity.ga</td>
-        <td>25690</td>
-        <td>java.atpcity.ga:25690</td>
-    </tr>
-</table>
-
-## Bedrock Server
-<table>
-    <tr>
-        <td rowspan=2>&nbsp;</td>
-        <td colspan=2>Bedrock Edition</td>
+        <td rowspan=5>Through Cloudflare DNS</td>
+        <td>bedrock.aurummcnet.ga</td>
+        <td rowspan=5>25690</td>
+        <td>java.aurummcnet.ga:25690</td>
     </tr>
     <tr>
-        <td>Server Address (IP)</td>
-        <td>Server Port</td>
+        <td>bedrock.aurummcnetwork.ga</td>
+        <td>java.aurummcnetwork.ga:25690</td>
     </tr>
     <tr>
-        <td>Direct Connection IP</td>
-        <td>45.134.8.50</td>
-        <td>19244</td>
+        <td>bedrock.aurumminecraftnetwork.ga</td>
+        <td>java.aurumminecraftnetwork.ga:25690</td>
     </tr>
     <tr>
-        <td>Through Cloudflare DNS</td>
-        <td>be.atpcity.ga</td>
-        <td>19244</td>
+        <td>bedrock.aurumnet.ga</td>
+        <td>java.aurumnet.ga:25690</td>
+    </tr>
+    <tr>
+        <td>bedrock.aurumnetwork.ga</td>
+        <td>java.aurumnetwork.ga:25690</td>
     </tr>
 </table>
 
@@ -53,4 +46,4 @@ This is a very common problem. Simply restart Minecraft: Bedrock Edition and con
 **Our server is not a realm.**
 Please make sure that you are using the "Server" tab for adding the server information.
 # Timed out
-If you are on Bedrock Edition, please contact the owner at the [Discord Server](https://discord.atpcity.ga). This is likely a GeyserMC issue and could be solved by updating GeyserMC.
+If you are on Bedrock Edition, please contact the owner at the [Discord Server](https://discord.aurummcnet.ga). This is likely a GeyserMC issue and could be solved by updating GeyserMC.
