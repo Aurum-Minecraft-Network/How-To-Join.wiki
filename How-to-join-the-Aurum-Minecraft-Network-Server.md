@@ -61,9 +61,25 @@ If the IP supplied above did not work correctly, you may try the other IP addres
     </tr>
     <tr>
         <td rowspan=5>Through Cloudflare DNS</td>
-        <td>bedrock.atpcity.ga</td>
+        <td>bedrock.aurummcnet.ga</td>
         <td rowspan=5>25690</td>
-        <td>java.atpcity.ga:25690</td>
+        <td>java.aurummcnet.ga:25690</td>
+    </tr>
+    <tr>
+        <td>bedrock.aurummcnetwork.ga</td>
+        <td>java.aurummcnetwork.ga:25690</td>
+    </tr>
+    <tr>
+        <td>bedrock.aurumminecraftnetwork.ga</td>
+        <td>java.aurumminecraftnetwork.ga:25690</td>
+    </tr>
+    <tr>
+        <td>bedrock.aurumnet.ga</td>
+        <td>java.aurumnet.ga:25690</td>
+    </tr>
+    <tr>
+        <td>bedrock.aurumnetwork.ga</td>
+        <td>java.aurumnetwork.ga:25690</td>
     </tr>
 </table>
 
