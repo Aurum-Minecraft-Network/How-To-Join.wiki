@@ -78,7 +78,7 @@ If you wish to make sure, a list of Minecraft clients is available below.
     <tr>
         <td rowspan=7>Supported</td>
         <td>Minecraft (Android)</td>
-        <td rowspan=3><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Main-or-Parkour-Server#bedrock-edition-clients-windows-10-android-ios-ipados">Connection through GeyserMC</a></td>
+        <td rowspan=3><a href="https://github.com/Aurum-Minecraft-Network/How-To-Join/wiki/How-to-join-the-Aurum-Minecraft-Network-Server#bedrock-edition-clients-windows-10-android-ios-ipados">Connection through GeyserMC</a></td>
     </tr>
     <tr>
         <td>Minecraft (iOS/ iPadOS)</td>
