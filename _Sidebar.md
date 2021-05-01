@@ -1,2 +1,2 @@
-- [Connecting to the server](How-to-join-the-ATP-City-Server)
+- [Connecting to the server](How-to-join-the-Aurum-Minecraft-Network-Server)
 - [Troubleshooting](Common-Issues)
