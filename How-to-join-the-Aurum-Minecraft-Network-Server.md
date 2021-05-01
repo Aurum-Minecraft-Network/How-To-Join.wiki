@@ -88,7 +88,7 @@ If you wish to make sure, a list of Minecraft clients is available below.
     </tr>
     <tr>
         <td>Minecraft (PlayStation 4)</td>
-        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Main-or-Parkour-Server#bedrock-edition-clients-playstation-4">Connection through GeyserMC and other methods, requires a PlayStation Plus subscription</a></td>
+        <td><a href="https://github.com/Aurum-Minecraft-Network/How-To-Join/wiki/How-to-join-the-Aurum-Minecraft-Network-Server#bedrock-edition-clients-playstation-4">Connection through GeyserMC and other methods, requires a PlayStation Plus subscription</a></td>
     </tr>
     <tr>
         <td>Minecraft (Nintendo Switch)</td>
