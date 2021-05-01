@@ -100,7 +100,7 @@ If you wish to make sure, a list of Minecraft clients is available below.
     </tr>
     <tr>
         <td>Minecraft: Java Edition Premium/ Cracked (Windows/ MacOS/ Linux)</td>
-        <td><a href="https://github.com/ATP-City/How-To-Join/wiki/How-to-join-the-ATP-City-Main-or-Parkour-Server#java-edition-clients-windows-macos-linux">Direct Connection</a></td>
+        <td><a href="https://github.com/Aurum-Minecraft-Network/How-To-Join/wiki/How-to-join-the-Aurum-Minecraft-Network-Server#java-edition-clients-windows-macos-linux">Direct Connection</a></td>
     </tr>
     <tr>
         <td rowspan=10>Not supported</td>
