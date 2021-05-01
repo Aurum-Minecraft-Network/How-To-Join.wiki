@@ -60,9 +60,9 @@ If the IP supplied above did not work correctly, you may try the other IP addres
         <td>172.96.160.37:25690</td>
     </tr>
     <tr>
-        <td>Through Cloudflare DNS</td>
+        <td colspan=5>Through Cloudflare DNS</td>
         <td>bedrock.atpcity.ga</td>
-        <td>25690</td>
+        <td colspan=5>25690</td>
         <td>java.atpcity.ga:25690</td>
     </tr>
 </table>
