@@ -15,30 +15,30 @@ This is a very common problem. Simply restart Minecraft: Bedrock Edition and con
     <tr>
         <td>Direct Connection IP</td>
         <td>172.96.160.37</td>
-        <td>25690</td>
-        <td>172.96.160.37:25690</td>
+        <td>25700</td>
+        <td>172.96.160.37:25700</td>
     </tr>
     <tr>
         <td rowspan=5>Through Cloudflare DNS</td>
         <td>bedrock.aurummcnet.ga</td>
-        <td rowspan=5>25690</td>
-        <td>java.aurummcnet.ga:25690</td>
+        <td rowspan=5>25700</td>
+        <td>java.aurummcnet.ga:25700</td>
     </tr>
     <tr>
         <td>bedrock.aurummcnetwork.ga</td>
-        <td>java.aurummcnetwork.ga:25690</td>
+        <td>java.aurummcnetwork.ga:25700</td>
     </tr>
     <tr>
         <td>bedrock.aurumminecraftnetwork.ga</td>
-        <td>java.aurumminecraftnetwork.ga:25690</td>
+        <td>java.aurumminecraftnetwork.ga:25700</td>
     </tr>
     <tr>
         <td>bedrock.aurumnet.ga</td>
-        <td>java.aurumnet.ga:25690</td>
+        <td>java.aurumnet.ga:25700</td>
     </tr>
     <tr>
         <td>bedrock.aurumnetwork.ga</td>
-        <td>java.aurumnetwork.ga:25690</td>
+        <td>java.aurumnetwork.ga:25700</td>
     </tr>
 </table>
 
