@@ -1,10 +1,10 @@
 ## Java Edition clients (Windows, MacOS, Linux)
-To connect to the Aurum Minecraft Network server, log into Minecraft, select Multiplayer from the main menu, click the Add Server button, and enter the <i>Java IP</i> `java.aurummcnet.ga:25700` as the IP address.
+To connect to the Aurum Minecraft Network server, log into Minecraft, select Multiplayer from the main menu, click the Add Server button, and enter the <i>Java IP</i> `java.aurummcnet.ga:8664` as the IP address.
 
 Note that to access the Aurum Minecraft Network server you need to run the same version of Minecraft as the latest version which GeyserMC supports (as of 24/02/2021, v1.16.5). If you need help with this, you can learn more in the minecraft.net article on [Changing game version](https://help.minecraft.net/hc/en-us/articles/360034754852-Changing-game-versions-).
 
 ## Bedrock Edition clients (Windows 10, Android, iOS, iPadOS)
-To connect to the Aurum Minecraft Network Server, go to your Minecraft Bedrock client (e.g. Minecraft: Windows 10 Edition), press "Play", then go to the "Servers" tab. In the "Additional Servers" category, press "Add Server", then for the Server Address, enter the <i>Bedrock IP</i> `bedrock.aurummcnet.ga`, and for port, enter the <i>Bedrock Port</i> `25700`. This may not be available for every Minecraft Bedrock client.
+To connect to the Aurum Minecraft Network Server, go to your Minecraft Bedrock client (e.g. Minecraft: Windows 10 Edition), press "Play", then go to the "Servers" tab. In the "Additional Servers" category, press "Add Server", then for the Server Address, enter the <i>Bedrock IP</i> `bedrock.aurummcnet.ga`, and for port, enter the <i>Bedrock Port</i> `8664`. This may not be available for every Minecraft Bedrock client.
 
 ## Bedrock Edition clients (Xbox One, Nintendo Switch)
 To connect to the Aurum Minecraft Network Server, you will need an online service subscription for the console, which are <a href=https://www.xbox.com/en-us/live/gold target=_blank>Xbox Live Gold</a> and <a href=https://www.nintendo.com/switch/online-service target=_blank>Nintendo Switch Online</a> respectively. Use BedrockConnect to connect to the server as follows:
@@ -18,7 +18,7 @@ To connect to the Aurum Minecraft Network Server, you will need an online servic
 
 [![Nintendo Switch BedrockConnect](https://img.youtube.com/vi/zalT_oR1nPM/0.jpg)](https://www.youtube.com/watch?v=zalT_oR1nPM)
 
-Enter the <i>Bedrock IP</i> `bedrock.aurummcnet.ga` for the <i>Server Address</i>, and enter the <i>Bedrock Port</i> `25700` for the <i>Server Port</i>. Toggle <i>Add to server list</i> for ease of joining in the future.
+Enter the <i>Bedrock IP</i> `bedrock.aurummcnet.ga` for the <i>Server Address</i>, and enter the <i>Bedrock Port</i> `8664` for the <i>Server Port</i>. Toggle <i>Add to server list</i> for ease of joining in the future.
 ## Bedrock Edition Clients (PlayStation 4)
 Unfortunately at this time, PS4 does not have any external server support. However, there are ways around this by emulating a LAN game on your network on another device.
 
@@ -38,7 +38,7 @@ If you have an Android device, you have several options:
 ### Using an iOS device with a PlayStation 4
 If you have an iOS 14+ device, you can use [BedrockTogether](https://apps.apple.com/app/bedrocktogether/id1534593376).
 
-Enter the <i>Bedrock IP</i> `bedrock.aurummcnet.ga` for the <i>Server Address</i>, and enter the <i>Bedrock Port</i> `25700` for the <i>Server Port</i>.
+Enter the <i>Bedrock IP</i> `bedrock.aurummcnet.ga` for the <i>Server Address</i>, and enter the <i>Bedrock Port</i> `8664` for the <i>Server Port</i>.
 
 ## List of all IP addresses
 If the IP supplied above did not work correctly, you may try the other IP addresses listed in the list below:
@@ -56,30 +56,30 @@ If the IP supplied above did not work correctly, you may try the other IP addres
     <tr>
         <td>Direct Connection IP</td>
         <td>172.96.160.37</td>
-        <td>25700</td>
-        <td>172.96.160.37:25700</td>
+        <td>8664</td>
+        <td>172.96.160.37:8664</td>
     </tr>
     <tr>
         <td rowspan=5>Through Cloudflare DNS</td>
         <td>bedrock.aurummcnet.ga</td>
-        <td rowspan=5>25700</td>
-        <td>java.aurummcnet.ga:25700</td>
+        <td rowspan=5>8664</td>
+        <td>java.aurummcnet.ga:8664</td>
     </tr>
     <tr>
         <td>bedrock.aurummcnetwork.ga</td>
-        <td>java.aurummcnetwork.ga:25700</td>
+        <td>java.aurummcnetwork.ga:8664</td>
     </tr>
     <tr>
         <td>bedrock.aurumminecraftnetwork.ga</td>
-        <td>java.aurumminecraftnetwork.ga:25700</td>
+        <td>java.aurumminecraftnetwork.ga:8664</td>
     </tr>
     <tr>
         <td>bedrock.aurumnet.ga</td>
-        <td>java.aurumnet.ga:25700</td>
+        <td>java.aurumnet.ga:8664</td>
     </tr>
     <tr>
         <td>bedrock.aurumnetwork.ga</td>
-        <td>java.aurumnetwork.ga:25700</td>
+        <td>java.aurumnetwork.ga:8664</td>
     </tr>
 </table>
 
