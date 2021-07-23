@@ -1,8 +1,6 @@
 ## Java Edition clients (Windows, MacOS, Linux)
 To connect to the Aurum Minecraft Network server, log into Minecraft, select Multiplayer from the main menu, click the Add Server button, and enter the <i>Java IP</i> `java.aurummcnet.ga:8664` as the IP address.
 
-Note that to access the Aurum Minecraft Network server you need to run the same version of Minecraft as the latest version which GeyserMC supports (as of 24/07/2021, v1.17.10). If you need help with this, you can learn more in the minecraft.net article on [Changing game version](https://help.minecraft.net/hc/en-us/articles/360034754852-Changing-game-versions-).
-
 ## Bedrock Edition clients (Windows 10, Android, iOS, iPadOS)
 To connect to the Aurum Minecraft Network Server, go to your Minecraft Bedrock client (e.g. Minecraft: Windows 10 Edition), press "Play", then go to the "Servers" tab. In the "Additional Servers" category, press "Add Server", then for the Server Address, enter the <i>Bedrock IP</i> `bedrock.aurummcnet.ga`, and for port, enter the <i>Bedrock Port</i> `8664`. This may not be available for every Minecraft Bedrock client.
 
