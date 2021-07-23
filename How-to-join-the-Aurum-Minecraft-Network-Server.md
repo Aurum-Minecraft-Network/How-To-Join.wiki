@@ -53,9 +53,9 @@ If the IP supplied above did not work correctly, you may try the other IP addres
     </tr>
     <tr>
         <td>Direct Connection IP</td>
-        <td>172.96.160.37</td>
+        <td>45.134.8.80</td>
         <td>8664</td>
-        <td>172.96.160.37:8664</td>
+        <td>45.134.8.80:8664</td>
     </tr>
     <tr>
         <td rowspan=5>Through Cloudflare DNS</td>
