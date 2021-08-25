@@ -10,4 +10,29 @@ Method 1 is recommended on most Chromebooks, Chromebases, and Chromeboxes. Metho
 4. Open the .apk file with *Package Installer* (Right click/ double finger tap the file).
 5. Install the app.
 6. Login to your Xbox Live account.
-7. Continue following [these instructions](Bedrock-Edition-(Windows-10,-Android,-iOS,-iPadOS)).
+7. Continue by following [these instructions](Bedrock-Edition-(Windows-10,-Android,-iOS,-iPadOS)).
+
+### Method 2a: Installing Minecraft Java by Crostini
+1. For Chrome OS devices, <a href=https://sites.google.com/a/chromium.org/dev/chromium-os/chrome-os-systems-supporting-linux>Check whether your device supports Crostini.</a>
+2. You might need to enable the Chrome flag `chrome://flags/#enable-experimental-crostini-ui`.
+3. Find either *Linux (Beta)* or *Linux Development Environment* in your Chrome OS/ Chromium OS settings.
+4. Follow the prompts to enable Crostini on your device.
+5. <a href=https://launcher.mojang.com/download/Minecraft.deb>Download the Debian version of the Minecraft Launcher.</a>
+6. In your downloads folder, find `Minecraft.deb` and double click to install it.
+7. Minecraft should be installed in a folder called *Linux Apps* in the Chrome OS/ Chromium OS launcher.
+8. Continue by following [these instructions](Java-Edition-(Windows,-macOS,-Linux)).
+
+### Method 2b: Installing Minecraft Java by Crouton
+1. Enable Developer Mode on your device.
+    - <a href=https://chromium.googlesource.com/chromiumos/docs/+/master/developer_mode.md>General instructions</a>
+    - <a href=https://www.howtogeek.com/210817/how-to-enable-developer-mode-on-your-chromebook/>Chromebook instructions</a>
+2. Install Crouton on your device. Instructions are device-specific, so use the internet to your aid. (Keywords: Install Crouton Chrome OS/ Chromium OS)
+3. Once you have installed Crouton, run `enter-chroot` in the chroot shell.
+4. In the shell, run `sudo apt-get install openjdk-8-jre` to install Java.
+5. <a href=https://launcher.mojang.com/download/Minecraft.deb>Download the Debian version of the Minecraft Launcher.</a>
+6. Go back to the chroot shell, run `sudo dpkg -i ./Downloads/Minecraft.deb`.
+7. If you encounter any problems with missing dependencies, run the command `sudo apt install -f`.
+8. Now you should be able to run Minecraft, either by your GUI or by running `xiwi minecraft-launcher` in the chroot shell.
+9. Continue by following [these instructions](Java-Edition-(Windows,-macOS,-Linux)).
+## Didn't work?
+Try [troubleshooting](Common-Issues).
