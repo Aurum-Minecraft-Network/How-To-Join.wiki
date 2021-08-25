@@ -1,2 +1,7 @@
 - [Connecting to the server](How-to-join-the-Aurum-Minecraft-Network-Server)
+    - [Java Edition (Windows, macOS, Linux)](Java-Edition-(Windows,-macOS,-Linux))
+    - [Bedrock Edition (Windows 10, Android, iOS, iPadOS)](Bedrock-Edition-(Windows-10,-Android,-iOS,-iPadOS))
+    - [Bedrock Edition (Xbox One, Xbox Series X|S, Nintendo Switch)](Bedrock-Edition-(Xbox-One,-Xbox-Series-X%7CS,-Nintendo-Switch))
+    - [Bedrock Edition (PlayStation 4)](Bedrock-Edition-(PlayStation-4))
+    - [Chrome OS, Chromium OS](Chrome-OS,-Chromium-OS)
 - [Troubleshooting](Common-Issues)
