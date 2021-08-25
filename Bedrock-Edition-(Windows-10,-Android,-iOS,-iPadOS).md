@@ -1,4 +1,4 @@
-## The following are steps for **Java Edition**. If this is not your edition, [go back.](How-to-join-the-Aurum-Minecraft-Network-Server)
+## The following are steps for **Bedrock Edition (Windows 10, Android, iOS, iPadOS)**. If this is not your edition, [go back.](How-to-join-the-Aurum-Minecraft-Network-Server)
 1. Check that your client is of a [supported version of GeyserMC](https://github.com/GeyserMC/Geyser/wiki/Setup#prerequisites). As of Aug 25 2021, this is Bedrock version **1.17/1.17.1/1.17.2**.
 2. Open Minecraft.
 3. Press *Play*.
