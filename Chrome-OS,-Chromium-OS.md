@@ -13,7 +13,7 @@ Method 1 is recommended for most Chromebooks, Chromebases, and Chromeboxes. Meth
 7. Continue by following [these instructions](Bedrock-Edition-(Windows-10,-Android,-iOS,-iPadOS)).
 
 ### Method 2a: Installing Minecraft Java by Crostini
-1. For Chrome OS devices, <a href=https://sites.google.com/a/chromium.org/dev/chromium-os/chrome-os-systems-supporting-linux>Check whether your device supports Crostini.</a>
+1. For Chrome OS devices, <a href=https://sites.google.com/a/chromium.org/dev/chromium-os/chrome-os-systems-supporting-linux>check whether your device supports Crostini.</a>
 2. You might need to enable the Chrome flag `chrome://flags/#enable-experimental-crostini-ui`.
 3. Find either *Linux (Beta)* or *Linux Development Environment* in your Chrome OS/ Chromium OS settings.
 4. Follow the prompts to enable Crostini on your device.
