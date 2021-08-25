@@ -42,7 +42,7 @@ This page can help to troubleshoot some of your problems while connecting to our
 </table>
 
 # Unable to connect to world.
-This is a very common problem. Simply restart Minecraft: Bedrock Edition and connect to the server after the words "Aurum Minecraft Network" appear as bottom text in the button for our server.<br/>If the issue persists, make sure whether you have input the correct server IP Address and Port.<br/>If the issue still persists, [try a new set of server IP and Port.](Common-Issues/Alternative-IPs)
+This is a very common problem. Simply restart Minecraft: Bedrock Edition and connect to the server after the words "Aurum Minecraft Network" appear as bottom text in the button for our server.<br/>If the issue persists, make sure whether you have input the correct server IP Address and Port.<br/>If the issue still persists, [try a new set of server IP and Port.](Common-Issues#alternative-ips)
 # Need owner permission to join realm
 **Our server is not a realm.**
 Please make sure that you are using the "Server" tab for adding the server information.
