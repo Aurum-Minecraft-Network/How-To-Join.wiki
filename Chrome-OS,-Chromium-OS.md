@@ -31,16 +31,17 @@ Method 1 is recommended for most Chromebooks, Chromebases, and Chromeboxes. Meth
 1. Enable Developer Mode on your device.
     - <a href=https://chromium.googlesource.com/chromiumos/docs/+/master/developer_mode.md>General instructions</a>
     - <a href=https://www.howtogeek.com/210817/how-to-enable-developer-mode-on-your-chromebook/>Chromebook instructions</a>
-2. Install Crouton on your device. Instructions are device-specific, so use the internet to your aid. (Keywords: Install Crouton Chrome OS/ Chromium OS)
-3. Once you have installed Crouton, run `enter-chroot` in the bash shell.
-4. You should be now in the chroot shell.
-5. Run `sudo apt update`.
-6. Run `sudo apt upgrade`.
-7. Run `sudo apt-get install default-jdk`.
-8. <a href=https://launcher.mojang.com/download/Minecraft.deb>Go download the Debian version of the Minecraft Launcher using Chrome.</a>
-9. Go back to the chroot shell, run `sudo dpkg -i ./Downloads/Minecraft.deb`.
-10. If you encounter any problems with missing dependencies, run the command `sudo apt install -f`.
-11. Now you should be able to run Minecraft, either by your GUI or by running `xiwi minecraft-launcher` in the chroot shell.
-12. Continue by following [these instructions](Java-Edition-(Windows,-macOS,-Linux)).
+2. Enable the Chrome flag `chrome://flags/#exo-pointer-lock`.
+3. Install Crouton on your device. Instructions are device-specific, so use the internet to your aid. (Keywords: Install Crouton Chrome OS/ Chromium OS)
+4. Once you have installed Crouton, run `enter-chroot` in the bash shell.
+5. You should be now in the chroot shell.
+6. Run `sudo apt update`.
+7. Run `sudo apt upgrade`.
+8. Run `sudo apt-get install default-jdk`.
+9. <a href=https://launcher.mojang.com/download/Minecraft.deb>Go download the Debian version of the Minecraft Launcher using Chrome.</a>
+10. Go back to the chroot shell, run `sudo dpkg -i ./Downloads/Minecraft.deb`.
+11. If you encounter any problems with missing dependencies, run the command `sudo apt install -f`.
+12. Now you should be able to run Minecraft, either by your GUI or by running `xiwi minecraft-launcher` in the chroot shell.
+13. Continue by following [these instructions](Java-Edition-(Windows,-macOS,-Linux)).
 ## Didn't work?
 Try [troubleshooting](Common-Issues).
