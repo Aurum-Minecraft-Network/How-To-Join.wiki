@@ -12,6 +12,8 @@
 ### Using an iOS device with a PlayStation 4
 1. If you have an iOS 14+ device, you can use [BedrockTogether](https://apps.apple.com/app/bedrocktogether/id1534593376).
 
+***
+
 2. In the *Server Address* field, enter the **Bedrock IP** `bedrock.aurummcnet.ga`.
 3. In the *Server Port* field, enter the **Bedrock Port** `19132`.
 ## Didn't work?
