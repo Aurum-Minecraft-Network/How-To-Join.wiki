@@ -1,4 +1,4 @@
-This page can help to troubleshoot some of your problems while connecting to our server. If this did not solve your issue, go to our [Discord Server](https://discord.aurummcnet.ga) to get more help.
+This page can help to troubleshoot some of your problems while connecting to our server. **If this did not solve your issue, go to our [Discord Server](https://discord.aurummcnet.ga) to get more help.**
 # Unable to connect to world.
 This is a very common problem. Simply restart Minecraft: Bedrock Edition and connect to the server after the words "Aurum Minecraft Network" appear as bottom text in the button for our server.<br/>If the issue persists, make sure whether you have input the correct server IP Address and Port.<br/>If the issue still persists, try a new set of server IP and Port:
 <table>
