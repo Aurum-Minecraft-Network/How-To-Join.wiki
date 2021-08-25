@@ -1,7 +1,7 @@
 ## The following are steps for **Bedrock Edition (Xbox One, Xbox Series X|S, Nintendo Switch)**. If this is not your edition, [go back.](How-to-join-the-Aurum-Minecraft-Network-Server)
 1. Make sure you have an href=https://www.xbox.com/en-us/live/gold target=_blank>Xbox Live Gold</a> or <a href=https://www.nintendo.com/switch/online-service target=_blank>Nintendo Switch Online</a> subscription, which is required in order for your console to play online.
 2. Follow the video.
-    - Xbox One
+    - Xbox One, Xbox Series X|S
     <br>(Video linked below)<br>
     [![Xbox One BedrockConnect](https://img.youtube.com/vi/g8mHvasVHMs/0.jpg)](https://www.youtube.com/watch?v=g8mHvasVHMs)
 
