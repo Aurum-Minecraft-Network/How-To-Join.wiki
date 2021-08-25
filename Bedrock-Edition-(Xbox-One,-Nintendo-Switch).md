@@ -2,11 +2,11 @@
 1. Make sure you have an href=https://www.xbox.com/en-us/live/gold target=_blank>Xbox Live Gold</a> or <a href=https://www.nintendo.com/switch/online-service target=_blank>Nintendo Switch Online</a> subscription, which is required in order for your console to play online.
 2. Follow the video.
     - Xbox One
-    (Video linked below)
+    (Video linked below)<br>
     [![Xbox One BedrockConnect](https://img.youtube.com/vi/g8mHvasVHMs/0.jpg)](https://www.youtube.com/watch?v=g8mHvasVHMs)
 
     - Nintendo Switch 
-    (Video linked below)
+    (Video linked below)<br>
     [![Nintendo Switch BedrockConnect](https://img.youtube.com/vi/zalT_oR1nPM/0.jpg)](https://www.youtube.com/watch?v=zalT_oR1nPM)
 ## Didn't work?
 Try [troubleshooting](Common-Issues).
