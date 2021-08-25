@@ -1,1 +1,1 @@
-Lorem Ipsum
+The following are steps for **Java Edition**. If this is not your edition, [go back.](How-to-join-the-Aurum-Minecraft-Network-Server)
