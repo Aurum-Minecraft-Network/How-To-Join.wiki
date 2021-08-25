@@ -31,7 +31,7 @@ Method 1 is recommended for most Chromebooks, Chromebases, and Chromeboxes. Meth
 1. Enable Developer Mode on your device.
     - <a href=https://chromium.googlesource.com/chromiumos/docs/+/master/developer_mode.md>General instructions</a>
     - <a href=https://www.howtogeek.com/210817/how-to-enable-developer-mode-on-your-chromebook/>Chromebook instructions</a>
-2. Enable the Chrome flag `chrome://flags/#exo-pointer-lock`.
+2. Enable the Chrome/ Chromium flag `chrome://flags/#exo-pointer-lock`.
 3. Install Crouton on your device. Instructions are device-specific, so use the internet to your aid. (Keywords: Install Crouton Chrome OS/ Chromium OS)
 4. Once you have installed Crouton, run `enter-chroot` in the bash shell.
 5. You should be now in the chroot shell.
