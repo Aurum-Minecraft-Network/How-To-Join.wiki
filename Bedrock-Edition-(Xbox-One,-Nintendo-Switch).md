@@ -8,5 +8,8 @@
     - Nintendo Switch 
     <br>(Video linked below)<br>
     [![Nintendo Switch BedrockConnect](https://img.youtube.com/vi/zalT_oR1nPM/0.jpg)](https://www.youtube.com/watch?v=zalT_oR1nPM)
+3. In the *Server Address* field, enter the **Bedrock IP** `bedrock.aurummcnet.ga`.
+4. In the *Server Port* field, enter the **Bedrock Port** `19132`.
+5. (Optional) Toggle *Add to server list* for ease of joining in the future.
 ## Didn't work?
 Try [troubleshooting](Common-Issues).
