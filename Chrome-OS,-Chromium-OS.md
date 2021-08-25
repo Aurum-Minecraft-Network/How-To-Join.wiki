@@ -7,7 +7,7 @@ Method 1 is recommended for most Chromebooks, Chromebases, and Chromeboxes. Meth
     - <a href=https://chromium.googlesource.com/chromiumos/docs/+/master/developer_mode.md>General instructions</a>
     - <a href=https://www.howtogeek.com/210817/how-to-enable-developer-mode-on-your-chromebook/>Chromebook instructions</a>
 3. Obtain the .apk file for the Android version of Minecraft on the internet. (Hints: Monster, MCPE)
-4. Open the .apk file with *Package Installer* (Right click/ double finger tap the file).
+4. Open the .apk file with *Package Installer* (Right click/ two-finger tap the file).
 5. Install the app.
 6. Login to your Xbox Live account.
 7. Continue by following [these instructions](Bedrock-Edition-(Windows-10,-Android,-iOS,-iPadOS)).
