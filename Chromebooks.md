@@ -1,0 +1,2 @@
+## The following are steps for **_Chrome OS and Chromium OS \([Neverware CloudReady]\)(https://www.neverware.com/freedownload)_**. If this is not your edition, [go back.](How-to-join-the-Aurum-Minecraft-Network-Server)<br>This guide might not work on institution-managed (i.e. school-issued) Chromebooks.
+Method 1 is recommended on most Chromebooks. Method 2 is only recommended on those who use 
