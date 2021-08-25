@@ -3,3 +3,5 @@
 2. Select *Multiplayer* from the main menu.
 3. Click the *Add Server* button.
 4. Enter the **Java IP** `java.aurummcnet.ga` as the IP Address.
+## Didn't work?
+Try [troubleshooting](Common-Issues).
