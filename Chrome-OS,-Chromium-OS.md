@@ -1,5 +1,5 @@
 ## The following are steps for **_Chrome OS and Chromium OS \([Neverware CloudReady](https://www.neverware.com/freedownload)\)_**. If this is not your device, [go back.](How-to-join-the-Aurum-Minecraft-Network-Server)<br>This guide might not work on institution-managed (i.e. school-issued) Chromebooks.
-Method 1 is recommended for most Chromebooks, Chromebases, and Chromeboxes. Method 2 is only recommended for those who use a powerful device (e.g. with Intel i3/ i5/ i7 CPUs), or use Chromium OS.
+Method 1 is recommended for most Chromebooks, Chromebases, and Chromeboxes. Method 2 is only recommended for those who use a powerful device (e.g. with Intel i3/ i5/ i7 CPUs).
 
 ### Method 1: Installing Minecraft Bedrock Android
 1. Check whether your device supports the installation of Android apps. <a href=https://sites.google.com/a/chromium.org/dev/chromium-os/chrome-os-systems-supporting-android-apps>Learn which devices support Android apps.</a>
